@@ -45,7 +45,7 @@ dependencies:
   - ipywidgets>=8.1
   - traitlets>=5.14
   # Locale-aware number formatting (gui/i18n.py format_number); within
-  # pysepal 4.2.0's babel<3,>=2.17
+  # pysepal 4.4.1's babel<3,>=2.17
   - babel>=2.17,<3
   # Serving: Voila in the user's SEPAL sandbox (ui.ipynb). No container.
   - voila
@@ -71,10 +71,10 @@ dependencies:
       # pysepal 4.x resolves the credential source from runtime topology, so
       # Voila/Jupyter get a PROCESS session without the old fork's
       # in_solara_server_context patch (Decision 4 fallback retired).
-      # solara is pinned: pysepal 4 relies on three private solara APIs; 4.2.0
+      # solara is pinned: pysepal 4 relies on three private solara APIs; 4.4.1
       # needs >=1.64.1 and has reviewed up to 1.66.2 (pysepal's
       # docs/guides/solara-upstream.md).
-      - pysepal==4.2.0
+      - pysepal==4.4.1
       # pysepal 4.2 floor (tasks.cancel_task_async)
       - "ee-client>=3.4.0,<4"
       - solara==1.66.2
